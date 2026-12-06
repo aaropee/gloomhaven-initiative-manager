@@ -599,7 +599,7 @@ button {
   gap: 2px;
 }
 
-.name-input,
+.participant-name,
 .detail-input {
   width: 100%;
   min-width: 0;
@@ -609,7 +609,7 @@ button {
   background: transparent;
 }
 
-.name-input {
+.participant-name {
   color: var(--color-text);
   font-family: var(--font-body);
   font-size: 18px;
@@ -621,7 +621,6 @@ button {
   font-size: 12px;
 }
 
-.name-input:focus-visible,
 .detail-input:focus-visible {
   border-radius: 2px;
   box-shadow: 0 2px var(--color-focus);
@@ -856,7 +855,7 @@ select:focus-visible {
     font-size: 14px;
   }
 
-  .name-input {
+  .participant-name {
     font-size: 16px;
   }
 

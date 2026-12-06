@@ -663,29 +663,7 @@ onBeforeUnmount(cancelParticipantDrag)
                 <span class="drag-grip" aria-hidden="true">⠿</span>
               </button>
               <div class="participant-info">
-                <input
-                  v-model="participant.name"
-                  class="name-input"
-                  :aria-label="`${participant.type === 'character' ? 'Character' : 'Monster group'} name`"
-                  maxlength="36"
-                  @focus="$event.target.select()"
-                />
-                <input
-                  v-if="participant.type === 'character'"
-                  v-model="participant.detail"
-                  class="detail-input"
-                  aria-label="Character class or notes"
-                  placeholder="Class / notes"
-                  maxlength="36"
-                />
-                <input
-                  v-else
-                  v-model="participant.detail"
-                  class="detail-input"
-                  aria-label="Monster group notes"
-                  placeholder="Optional notes"
-                  maxlength="36"
-                />
+                <span class="participant-name">{{ participant.name }}</span>
               </div>
               <button
                 v-if="participant.active"
